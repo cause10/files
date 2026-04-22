@@ -56,7 +56,7 @@ def get_vram_gb():
             free += int(parts[1].strip())
     return total / 1024, free / 1024
 
-def calc_workers(free_gb, per_worker=3, cap=100):
+def calc_workers(free_gb, per_worker=4, cap=100):
     return min(max(int((free_gb - 1) / per_worker), 1), cap)
 
 # ── Worker management ──────────────────────────────────────
